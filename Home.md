@@ -1,0 +1,3 @@
+UnshortAPI est une API complètement gratuite et sans clé d'API permettant d'obtenir le lien original d'un lien raccourci. Cette API fonctionne sur la plupart des services de raccourcissement de liens (bit.ly, t.co, is.gd, etc), mais ne fonctionne pas sur les services qui demandent d'effectuer des clics avant d'obtenir le lien original (adf.ly, Grabify, etc).
+
+Vous pouvez aussi utiliser ce service depuis le [site Unshort](https://unshorten.johanstick.me).
