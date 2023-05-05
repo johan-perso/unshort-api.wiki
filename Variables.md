@@ -1,5 +1,3 @@
-## Liste des variables d'environnements
-
 Certaines variables d'environnements peuvent être définies pour personnaliser UnshortAPI lorsque vous l'hébergez vous-même, voici la liste :
 
 #### Base de données
