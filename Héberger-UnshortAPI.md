@@ -25,6 +25,8 @@
 
 > Ce guide vous permet d'héberger UnshortAPI sur votre propre appareil. Ces instructions ont été faites pour Linux mais peuvent fonctionner sous Windows.
 
+> ⚠️ L'adresse IP de l'hébergeur pourra être lue par les sites web dont vous tentez d'obtenir le lien original.
+
 > Pour cette méthode vous aurez besoin d'installer : 
 > * NPM et NodeJS v14 ou plus récent
 > * Git CLI
