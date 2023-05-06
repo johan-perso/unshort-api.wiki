@@ -1,10 +1,10 @@
 Vous pouvez héberger une instance vous-même, ou utiliser celle déjà hébergée (URL : `https://unshort-api.vercel.app` / `https://unshort-api.johanstick.me` (non recommandé, le domaine va expirer dans quelques mois)).
 
-### `GET /`
+### GET `/`
 
 Redirige vers ce repo GitHub
 
-### `POST /`
+### POST `/`
 
 Lance une recherche sur un lien.
 
