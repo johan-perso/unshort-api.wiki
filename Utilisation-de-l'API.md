@@ -42,7 +42,7 @@ __En cas d'erreur__
 ```js
 {
 	"statusCode": xxx,
-	"error": "Code de l'erreur",
+	"error": "Erreur, fait pour être court et universel",
 	"message": "Contenu de l'erreur, assez user-friendly"
 }
 ```
