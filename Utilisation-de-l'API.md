@@ -14,7 +14,7 @@ Répond un objet JSON :
 
 __Si tout s'est bien passé__
 
-```json
+```js
 {
 	"url": "L'url que vous avez donné",
 	"redirected": "L'url original",
@@ -39,7 +39,7 @@ __Si tout s'est bien passé__
 
 __En cas d'erreur__
 
-```json
+```js
 {
 	"statusCode": xxx,
 	"error": "Code de l'erreur",
