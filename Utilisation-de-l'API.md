@@ -1,4 +1,4 @@
-Vous pouvez héberger une instance vous-même, ou utiliser celle déjà hébergée (URL : `https://unshort-api.vercel.app` / `https://unshort-api.johanstick.me` (non recommandé, le domaine va expirer dans quelques mois)).
+Vous pouvez héberger une instance vous-même, ou utiliser celle déjà hébergée (URL : `https://unshort-api.vercel.app` / `https://unshort-api.johanstick.fr`).
 
 ### GET `/`
 
@@ -8,7 +8,7 @@ Redirige vers ce repo GitHub
 
 Lance une recherche sur un lien.
 
-Accepte un body JSON contenant le lien via la propriété "link", ou une query qui contient la propriété "link" (exemple : `https://unshort-api.johanstick.me/?link=https://is.gd/t1kKVI`).
+Accepte un body JSON contenant le lien via la propriété "link", ou une query qui contient la propriété "link" (exemple : `https://unshort-api.johanstick.fr/?link=https://is.gd/t1kKVI`).
 
 Répond un objet JSON :
 
