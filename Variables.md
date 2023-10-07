@@ -7,7 +7,7 @@ Certaines variables d'environnements peuvent être définies pour personnaliser 
 
 Ces variables doivent être remplies si vous souhaitez utiliser l'enregistrement des liens dans une base de donnée.
 
-Pour comprendre comment les définir, lisez la page du [wiki](https://github.com/johan-perso/unshort-api/wiki/H%C3%A9berger) pour héberger UnshortAPI vous-même.
+Pour comprendre comment les définir, lisez la page du [wiki](https://github.com/johan-perso/unshort-api/wiki/H%C3%A9berger-UnshortAPI) pour héberger UnshortAPI vous-même.
 
 ### Vérification des liens
 
